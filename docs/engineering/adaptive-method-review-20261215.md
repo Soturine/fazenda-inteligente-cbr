@@ -20,3 +20,7 @@ Before material discovery, development, audit, correction or promotion inspect a
 ## Research leads (recheck at adoption)
 - https://scikit-learn.org/stable/common_pitfalls
 - https://agilealliance.org/glossary/atdd/
+
+## Worked CBR experiment (NOT_RUN)
+
+Inspect actual Phaser/TypeScript CBR data and scoring before deciding if a change is needed. Invented development corpus: cases with different crop condition, soil and objective, with labels reviewed before retrieval. A held-out case similar in relevant attributes but paraphrased must not be rejected for missing a literal word; an unrelated case with matching terminology must not automatically win. Preserve documented tie/unknown handling rather than inventing one. Compare current CBR with simple rule/nearest baseline on identical cases, then fresh cases withheld from calibration; measure relevance, explanation fidelity and coverage/abstention separately from player enjoyment. Verify economy/save-reload independently with native tests on actual rules. Record corpus version, case selection, outcome rationale and real playtest task feedback, if available. Avoid forcing an ML framework or hardcoded crop winners. [Leakage guidance](https://scikit-learn.org/stable/common_pitfalls.html).
